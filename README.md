@@ -1,0 +1,2 @@
+# Cyber-Bullying-Detection-using-Deep-Learning-using-Natural-language-processing-
+—Social media platforms have become one of the primary  communication channels worldwide. Unfortunately, these platforms  are also exploited for harmful activities, with cyberbullying being a  significant concern, particularly among younger users. This research  presents a novel model aimed at detecting instances of cyberbullying  
